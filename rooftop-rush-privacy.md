@@ -1,6 +1,6 @@
 # Rooftop Rush privacy policy
 
-Developer: ArtMaker. App: Rooftop Rush for Android (com.rooftoprush.pip). Last updated: 30 December 2026.
+Developer: ArtMaker. App: Rooftop Rush for Android (com.rooftoprush.pip). Last updated: 31 December 2026.
 
 ## What stays on your device
 
@@ -8,7 +8,7 @@ Your coins, outfits, extra lives, boosts, rewards, progress, settings and local 
 
 ## Google Play Games
 
-You can play without signing in. Google Play Games may sign you in automatically, depending on your Play Games settings. When you are signed in, the game sends your score to Google for the leaderboard. Your gamer name, avatar and scores may be visible to other players, depending on your profile settings. ArtMaker does not run its own server for these scores.
+You can play without signing in. Google Play Games starts only for players who say they are 13 or older. It may then sign you in automatically, depending on your Play Games settings. Younger players see their own best score on this device instead. When you are signed in, the game sends your score to Google for the leaderboard. Your gamer name, avatar and scores may be visible to other players, depending on your profile settings. ArtMaker does not run its own server for these scores.
 
 ## Advertising
 
@@ -16,7 +16,7 @@ The game uses Google AdMob and Google User Messaging Platform. You can choose to
 
 ## Children and families
 
-The game requests child-directed ads with a G content rating for every player. It does not ask your age and does not use the Android advertising ID permission.
+The game requests child-directed ads with a G content rating for every player. It does not use the Android advertising ID permission. The game asks your birth month and year once, only to decide whether Google Play Games may start. It saves whether you are 13 or older on your device. It does not save or send your birth date.
 
 ## Device features
 
