@@ -22,6 +22,10 @@ The game requests child-directed ads with a G content rating for every player. I
 
 The game can vibrate. It does not ask for your contacts, camera, microphone or location.
 
+## Security
+
+Android keeps your local data private to the app. Data sent to Google is encrypted on the way. ArtMaker has no server for this game and does not store personal data from it.
+
 ## Keeping and deleting data
 
 Progress stays on your device until you clear the app's storage or uninstall the game. ArtMaker cannot restore it. This does not delete scores held by Google. You can manage or delete those in your Google Play Games settings.

@@ -1,6 +1,6 @@
 # Oops! I Cooked privacy policy
 
-Developer: ArtMaker. App: Oops! I Cooked for Android (com.artmaker.oopsicooked). Last updated: 30 December 2026.
+Developer: ArtMaker. App: Oops! I Cooked for Android (com.artmaker.oopsicooked). Last updated: 31 December 2026.
 
 ## What stays on your device
 
@@ -17,6 +17,10 @@ Ads are off by default. A parent or other adult can turn them on under Privacy, 
 ## Children and families
 
 The game requests child-directed, non-personalized ads with a G content rating. It does not use the Android advertising ID permission and does not ask for your location.
+
+## Security
+
+Android keeps your local data private to the app. Data sent to Google is encrypted on the way. ArtMaker has no server for this game and does not store personal data from it.
 
 ## Keeping and deleting data
 

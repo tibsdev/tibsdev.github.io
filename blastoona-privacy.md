@@ -1,10 +1,10 @@
 # Blastoona! privacy policy
 
-Developer: ArtMaker. App: Blastoona! for Android (com.artmaker.blastoona). Last updated: 30 December 2026.
+Developer: ArtMaker. App: Blastoona! for Android (com.artmaker.blastoona). Last updated: 31 December 2026.
 
 ## Playing the game
 
-You can play without an account. Campaign levels, the daily puzzle and replays work offline. You can choose to watch an ad for a rainbow ball. Full-screen ads may also appear after some campaign wins. Daily Tower has no ads. Ads need an internet connection.
+You can play without an account. Campaign levels, the daily puzzle and replays work offline. You can choose to watch an ad for a rainbow ball. Full-screen ads may also appear after the score of some campaign wins. Daily Tower has no ads. Ads need an internet connection.
 
 ## What stays on your device
 
@@ -17,6 +17,10 @@ Blastoona! uses Google Mobile Ads and Google User Messaging Platform. Google may
 ## Children and families
 
 The app requests child-directed, non-personalized ads with a G content rating. It does not use the Android advertising ID permission.
+
+## Security
+
+Android keeps your saved game private to the app. Data sent to Google is encrypted on the way. ArtMaker has no server for this game and does not store personal data from it.
 
 ## Keeping and deleting data
 
