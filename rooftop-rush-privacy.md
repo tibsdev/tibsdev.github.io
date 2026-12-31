@@ -1,6 +1,6 @@
-# Rooftop Rush privacy policy
+# Swingaroo privacy policy
 
-Developer: ArtMaker. App: Rooftop Rush for Android (com.rooftoprush.pip). Last updated: 31 December 2026.
+Developer: ArtMaker. App: Swingaroo (formerly Rooftop Rush) for Android (com.rooftoprush.pip). Last updated: 31 December 2026.
 
 ## What stays on your device
 
@@ -32,4 +32,4 @@ Progress stays on your device until you clear the app's storage or uninstall the
 
 ## Contact
 
-For privacy questions, use the email address listed under App support on the Rooftop Rush page on Google Play.
+For privacy questions, use the email address listed under App support on the Swingaroo page on Google Play.
